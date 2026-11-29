@@ -1,111 +1,119 @@
 [
   {
-    "code": "HWAWELLTEX",
+    "code": "ARGONDENIM",
     "rank": 1,
     "rankChange": null,
     "status": "new",
-    "riskReward": null,
-    "adx": 30.00715326921669,
-    "mfi": 71.94395453596172,
+    "riskReward": {
+      "ratio": 2
+    },
+    "adx": 25.285875984497782,
+    "mfi": 59.23041937394881,
     "obvTrend": "rising"
   },
   {
-    "code": "BEXIMCO",
+    "code": "MLDYEING",
     "rank": 2,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 4.5
+      "ratio": 0.2
     },
-    "adx": null,
-    "mfi": 81.86974285260965,
+    "adx": 28.447165185095418,
+    "mfi": 57.673138336283756,
     "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMTEX",
+    "code": "BPPL",
     "rank": 3,
-    "rankChange": 3,
+    "rankChange": null,
+    "status": "new",
     "riskReward": null,
-    "adx": 29.559862434852967,
-    "mfi": 77.76148077512522,
-    "obvTrend": "flat"
+    "adx": 41.02111624782533,
+    "mfi": 68.10307772079089,
+    "obvTrend": "rising"
   },
   {
-    "code": "ENVOYTEX",
+    "code": "SAIHAMCOT",
     "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 1.6
+      "ratio": 0.3
     },
-    "adx": 32.47044486910365,
-    "mfi": 54.75230175421429,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "SPCL",
-    "rank": 5,
-    "rankChange": 5,
-    "riskReward": null,
-    "adx": 47.50107405176052,
-    "mfi": 67.42847632933683,
+    "adx": 21.818380417418943,
+    "mfi": 51.67258392492129,
     "obvTrend": "flat"
   },
   {
-    "code": "INTRACO",
+    "code": "BDAUTOCA",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 28.92389670032679,
+    "mfi": 80.82646640187141,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ACMEPL",
     "rank": 6,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.1
+      "ratio": 0
     },
-    "adx": 28.499716072449193,
-    "mfi": 61.12387396279083,
+    "adx": 32.52799730052691,
+    "mfi": 75.3270999933726,
     "obvTrend": "rising"
   },
   {
-    "code": "SAPORTL",
+    "code": "SIMTEX",
     "rank": 7,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.6
     },
-    "adx": 16.28731038754949,
-    "mfi": 57.583252833340694,
+    "adx": 27.915564816402814,
+    "mfi": 67.97834653159279,
     "obvTrend": "rising"
   },
   {
-    "code": "FEKDIL",
+    "code": "PTL",
     "rank": 8,
-    "rankChange": 1,
-    "riskReward": {
-      "ratio": 0.6
-    },
-    "adx": 30.888296007554082,
-    "mfi": 69.77119154417807,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "NITOLINS",
-    "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.7
+      "ratio": 0.2
     },
-    "adx": 10.299193127258699,
-    "mfi": 52.38913101709669,
-    "obvTrend": "falling"
+    "adx": 14.722516455986575,
+    "mfi": 61.421280100451305,
+    "obvTrend": "rising"
   },
   {
-    "code": "ICBAMCL2ND",
+    "code": "INTRACO",
+    "rank": 9,
+    "rankChange": -3,
+    "riskReward": {
+      "ratio": 0.1
+    },
+    "adx": 28.96100546625922,
+    "mfi": 61.02040542483046,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "MATINSPINN",
     "rank": 10,
     "rankChange": null,
     "status": "new",
-    "riskReward": null,
-    "adx": 38.75881319622493,
-    "mfi": 83.67959839866606,
-    "obvTrend": "rising"
+    "riskReward": {
+      "ratio": 0.1
+    },
+    "adx": 55.592166670974,
+    "mfi": 54.25160456484724,
+    "obvTrend": "flat"
   }
 ]
