@@ -1,119 +1,115 @@
 [
   {
-    "code": "ARGONDENIM",
+    "code": "SAIHAMCOT",
     "rank": 1,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 2
-    },
-    "adx": 25.285875984497782,
-    "mfi": 59.23041937394881,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "MLDYEING",
-    "rank": 2,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 3,
     "riskReward": {
       "ratio": 0.2
     },
-    "adx": 28.447165185095418,
-    "mfi": 57.673138336283756,
+    "adx": 23.392515885897406,
+    "mfi": 64.78090466289504,
     "obvTrend": "rising"
   },
   {
-    "code": "BPPL",
-    "rank": 3,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 41.02111624782533,
-    "mfi": 68.10307772079089,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SAIHAMCOT",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
+    "code": "ARGONDENIM",
+    "rank": 2,
+    "rankChange": -1,
     "riskReward": {
       "ratio": 0.3
     },
-    "adx": 21.818380417418943,
-    "mfi": 51.67258392492129,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "BDAUTOCA",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 28.92389670032679,
-    "mfi": 80.82646640187141,
+    "adx": 25.778054282405407,
+    "mfi": 62.98117724534976,
     "obvTrend": "rising"
   },
   {
     "code": "ACMEPL",
-    "rank": 6,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0
-    },
-    "adx": 32.52799730052691,
-    "mfi": 75.3270999933726,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SIMTEX",
-    "rank": 7,
-    "rankChange": null,
-    "status": "new",
+    "rank": 3,
+    "rankChange": 3,
     "riskReward": {
       "ratio": 0.6
     },
-    "adx": 27.915564816402814,
-    "mfi": 67.97834653159279,
+    "adx": 33.11118529425804,
+    "mfi": 67.45583343735804,
     "obvTrend": "rising"
   },
   {
-    "code": "PTL",
-    "rank": 8,
+    "code": "MIRAKHTER",
+    "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 1.1
     },
-    "adx": 14.722516455986575,
-    "mfi": 61.421280100451305,
+    "adx": 32.25029838232405,
+    "mfi": 69.02663816594303,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "HWAWELLTEX",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 34.28459175257929,
+    "mfi": 82.42472145835146,
     "obvTrend": "rising"
   },
   {
     "code": "INTRACO",
-    "rank": 9,
-    "rankChange": -3,
+    "rank": 6,
+    "rankChange": 3,
     "riskReward": {
-      "ratio": 0.1
+      "ratio": 0.2
     },
-    "adx": 28.96100546625922,
-    "mfi": 61.02040542483046,
+    "adx": 29.619575210965202,
+    "mfi": 66.69802015511958,
     "obvTrend": "rising"
   },
   {
-    "code": "MATINSPINN",
-    "rank": 10,
+    "code": "MLDYEING",
+    "rank": 7,
+    "rankChange": -5,
+    "riskReward": {
+      "ratio": 0.3
+    },
+    "adx": 29.109930066457643,
+    "mfi": 57.673138336283756,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ACFL",
+    "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.1
     },
-    "adx": 55.592166670974,
-    "mfi": 54.25160456484724,
-    "obvTrend": "flat"
+    "adx": 42.65805394883803,
+    "mfi": 78.05667387661717,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BEXIMCO",
+    "rank": 9,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.7
+    },
+    "adx": null,
+    "mfi": 75.01754546469215,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ITC",
+    "rank": 10,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 4
+    },
+    "adx": 35.118890594485045,
+    "mfi": 86.07456903424483,
+    "obvTrend": "rising"
   }
 ]
