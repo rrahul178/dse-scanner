@@ -1,115 +1,112 @@
 [
   {
-    "code": "SAIHAMCOT",
+    "code": "SQUARETEXT",
     "rank": 1,
-    "rankChange": 3,
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 23.392515885897406,
-    "mfi": 64.78090466289504,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 31.46361870449906,
+    "mfi": 61.414995231032876,
     "obvTrend": "rising"
   },
   {
-    "code": "ARGONDENIM",
+    "code": "HWAWELLTEX",
     "rank": 2,
-    "rankChange": -1,
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 25.778054282405407,
-    "mfi": 62.98117724534976,
+    "rankChange": 3,
+    "riskReward": null,
+    "adx": 37.029086048441265,
+    "mfi": 85.21614129226384,
     "obvTrend": "rising"
   },
   {
-    "code": "ACMEPL",
+    "code": "ASIATICLAB",
     "rank": 3,
-    "rankChange": 3,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
       "ratio": 0.6
     },
-    "adx": 33.11118529425804,
-    "mfi": 67.45583343735804,
+    "adx": 19.666256756097283,
+    "mfi": 71.42052361563606,
     "obvTrend": "rising"
   },
   {
-    "code": "MIRAKHTER",
+    "code": "APEXFOODS",
     "rank": 4,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 34.78006993357826,
+    "mfi": 70.19923059425595,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "APEXSPINN",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.2
+    },
+    "adx": 17.85859933437386,
+    "mfi": 75.2686986819868,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "MLDYEING",
+    "rank": 6,
+    "rankChange": 1,
+    "riskReward": {
+      "ratio": 0.9
+    },
+    "adx": 30.569434510901456,
+    "mfi": 62.69778050165619,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BRACBANK",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.2
+    },
+    "adx": 23.254366839464648,
+    "mfi": 60.800789826835825,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ENVOYTEX",
+    "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 1.1
     },
-    "adx": 32.25029838232405,
-    "mfi": 69.02663816594303,
-    "obvTrend": "rising"
+    "adx": 28.2477792420427,
+    "mfi": 59.260892096325804,
+    "obvTrend": "falling"
   },
   {
-    "code": "HWAWELLTEX",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 34.28459175257929,
-    "mfi": 82.42472145835146,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "INTRACO",
-    "rank": 6,
-    "rankChange": 3,
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 29.619575210965202,
-    "mfi": 66.69802015511958,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "MLDYEING",
-    "rank": 7,
-    "rankChange": -5,
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 29.109930066457643,
-    "mfi": 57.673138336283756,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "ACFL",
-    "rank": 8,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.1
-    },
-    "adx": 42.65805394883803,
-    "mfi": 78.05667387661717,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BEXIMCO",
+    "code": "NITOLINS",
     "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.7
+      "ratio": 0.3
     },
-    "adx": null,
-    "mfi": 75.01754546469215,
+    "adx": 11.93577462734717,
+    "mfi": 68.89077340731313,
     "obvTrend": "rising"
   },
   {
-    "code": "ITC",
+    "code": "MALEKSPIN",
     "rank": 10,
     "rankChange": null,
     "status": "new",
-    "riskReward": {
-      "ratio": 4
-    },
-    "adx": 35.118890594485045,
-    "mfi": 86.07456903424483,
+    "riskReward": null,
+    "adx": 38.61099941133223,
+    "mfi": 86.09651945655085,
     "obvTrend": "rising"
   }
 ]

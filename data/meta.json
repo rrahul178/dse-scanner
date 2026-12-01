@@ -1,18 +1,18 @@
 {
-  "lastAttemptedAt": "2026-11-30T14:57:03.994Z",
-  "lastScrapedAt": "2026-11-30T14:57:03.994Z",
+  "lastAttemptedAt": "2026-12-01T22:17:13.573Z",
+  "lastScrapedAt": "2026-12-01T22:17:13.573Z",
   "candidateCount": 40,
   "watchlist": [
-    "SAIHAMCOT",
-    "ARGONDENIM",
-    "ACMEPL",
-    "MIRAKHTER",
+    "SQUARETEXT",
     "HWAWELLTEX",
-    "INTRACO",
+    "ASIATICLAB",
+    "APEXFOODS",
+    "APEXSPINN",
     "MLDYEING",
-    "ACFL",
-    "BEXIMCO",
-    "ITC"
+    "BRACBANK",
+    "ENVOYTEX",
+    "NITOLINS",
+    "MALEKSPIN"
   ],
   "strategy": "RSI(14) + MA20/50 ক্রসওভার + ২০-দিন ব্রেকআউট + ভলিউম স্পাইক + ক্যান্ডেলস্টিক প্যাটার্ন + SMC (Order Block/FVG/Liquidity Sweep)",
   "noFreshSession": false,
