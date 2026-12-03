@@ -1,112 +1,109 @@
 [
   {
-    "code": "SQUARETEXT",
-    "rank": 1,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 31.46361870449906,
-    "mfi": 61.414995231032876,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "HWAWELLTEX",
-    "rank": 2,
-    "rankChange": 3,
-    "riskReward": null,
-    "adx": 37.029086048441265,
-    "mfi": 85.21614129226384,
-    "obvTrend": "rising"
-  },
-  {
     "code": "ASIATICLAB",
-    "rank": 3,
+    "rank": 1,
+    "rankChange": 2,
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 20.573513027783232,
+    "mfi": 73.20396832254431,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "RUNNERAUTO",
+    "rank": 2,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.6
+      "ratio": 0.4
     },
-    "adx": 19.666256756097283,
-    "mfi": 71.42052361563606,
-    "obvTrend": "rising"
+    "adx": 25.679112344321684,
+    "mfi": 57.95173303874093,
+    "obvTrend": "falling"
   },
   {
-    "code": "APEXFOODS",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
+    "code": "ENVOYTEX",
+    "rank": 3,
+    "rankChange": 5,
     "riskReward": null,
-    "adx": 34.78006993357826,
-    "mfi": 70.19923059425595,
+    "adx": 28.72076547816551,
+    "mfi": 71.0612743223822,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "SQUARETEXT",
+    "rank": 4,
+    "rankChange": -3,
+    "riskReward": null,
+    "adx": 33.18516120471316,
+    "mfi": 66.11910455644787,
     "obvTrend": "rising"
   },
   {
-    "code": "APEXSPINN",
+    "code": "BXPHARMA",
     "rank": 5,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 3.2
     },
-    "adx": 17.85859933437386,
-    "mfi": 75.2686986819868,
+    "adx": 11.60578937722473,
+    "mfi": 29.833350952884942,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "HWAWELLTEX",
+    "rank": 6,
+    "rankChange": -4,
+    "riskReward": null,
+    "adx": 39.96256244311309,
+    "mfi": 88.68489748253057,
     "obvTrend": "rising"
   },
   {
     "code": "MLDYEING",
-    "rank": 6,
-    "rankChange": 1,
-    "riskReward": {
-      "ratio": 0.9
-    },
-    "adx": 30.569434510901456,
-    "mfi": 62.69778050165619,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BRACBANK",
     "rank": 7,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": -1,
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 1
     },
-    "adx": 23.254366839464648,
-    "mfi": 60.800789826835825,
+    "adx": 31.924687677090485,
+    "mfi": 52.91209752190933,
     "obvTrend": "rising"
   },
   {
-    "code": "ENVOYTEX",
+    "code": "JAMUNABANK",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 1.1
+      "ratio": 0.1
     },
-    "adx": 28.2477792420427,
-    "mfi": 59.260892096325804,
-    "obvTrend": "falling"
+    "adx": 37.81660279218094,
+    "mfi": 75.15527165460466,
+    "obvTrend": "flat"
   },
   {
-    "code": "NITOLINS",
+    "code": "EBL",
     "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.3
+      "ratio": 5.2
     },
-    "adx": 11.93577462734717,
-    "mfi": 68.89077340731313,
+    "adx": 34.52335791992159,
+    "mfi": 77.2871589412034,
     "obvTrend": "rising"
   },
   {
-    "code": "MALEKSPIN",
+    "code": "SPCERAMICS",
     "rank": 10,
     "rankChange": null,
     "status": "new",
     "riskReward": null,
-    "adx": 38.61099941133223,
-    "mfi": 86.09651945655085,
+    "adx": 43.63866119026252,
+    "mfi": 76.28863316863396,
     "obvTrend": "rising"
   }
 ]
