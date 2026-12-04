@@ -1,109 +1,116 @@
 [
   {
-    "code": "ASIATICLAB",
+    "code": "RUNNERAUTO",
     "rank": 1,
-    "rankChange": 2,
+    "rankChange": 1,
     "riskReward": {
-      "ratio": 0.5
+      "ratio": 0.2
     },
-    "adx": 20.573513027783232,
-    "mfi": 73.20396832254431,
+    "adx": 25.08661491323374,
+    "mfi": 65.9914846231953,
     "obvTrend": "rising"
   },
   {
-    "code": "RUNNERAUTO",
+    "code": "GQBALLPEN",
     "rank": 2,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.4
+      "ratio": 0.8
     },
-    "adx": 25.679112344321684,
-    "mfi": 57.95173303874093,
-    "obvTrend": "falling"
+    "adx": 12.249173299284307,
+    "mfi": 41.33080617636016,
+    "obvTrend": "rising"
   },
   {
-    "code": "ENVOYTEX",
+    "code": "SAPORTL",
     "rank": 3,
-    "rankChange": 5,
-    "riskReward": null,
-    "adx": 28.72076547816551,
-    "mfi": 71.0612743223822,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "SQUARETEXT",
-    "rank": 4,
-    "rankChange": -3,
-    "riskReward": null,
-    "adx": 33.18516120471316,
-    "mfi": 66.11910455644787,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BXPHARMA",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 3.2
-    },
-    "adx": 11.60578937722473,
-    "mfi": 29.833350952884942,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "HWAWELLTEX",
-    "rank": 6,
-    "rankChange": -4,
-    "riskReward": null,
-    "adx": 39.96256244311309,
-    "mfi": 88.68489748253057,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "MLDYEING",
-    "rank": 7,
-    "rankChange": -1,
-    "riskReward": {
-      "ratio": 1
-    },
-    "adx": 31.924687677090485,
-    "mfi": 52.91209752190933,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "JAMUNABANK",
-    "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.1
     },
-    "adx": 37.81660279218094,
-    "mfi": 75.15527165460466,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "EBL",
-    "rank": 9,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 5.2
-    },
-    "adx": 34.52335791992159,
-    "mfi": 77.2871589412034,
+    "adx": 15.43555993930344,
+    "mfi": 61.86282217941655,
     "obvTrend": "rising"
   },
   {
-    "code": "SPCERAMICS",
-    "rank": 10,
+    "code": "GLDNJMF",
+    "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": null,
-    "adx": 43.63866119026252,
-    "mfi": 76.28863316863396,
+    "adx": 25.7685311417757,
+    "mfi": 92.46952077192608,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "GENEXIL",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 39.34621054685689,
+    "mfi": 73.54636871290825,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ARGONDENIM",
+    "rank": 6,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 1.9
+    },
+    "adx": 25.558722378232655,
+    "mfi": 47.19669225832369,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "MLDYEING",
+    "rank": 7,
+    "rankChange": 0,
+    "riskReward": {
+      "ratio": 0.1
+    },
+    "adx": 32.368801985475805,
+    "mfi": 50.73703187500436,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ENVOYTEX",
+    "rank": 8,
+    "rankChange": -5,
+    "riskReward": {
+      "ratio": 0.2
+    },
+    "adx": 29.415554319644713,
+    "mfi": 72.40429755029405,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "JAMUNABANK",
+    "rank": 9,
+    "rankChange": -1,
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 35.79095302735707,
+    "mfi": 68.14782788765035,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "SAIHAMCOT",
+    "rank": 10,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 28.919796335426703,
+    "mfi": 47.471979628997595,
     "obvTrend": "rising"
   }
 ]
