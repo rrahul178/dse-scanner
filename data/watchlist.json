@@ -1,114 +1,111 @@
 [
   {
-    "code": "ASIATICLAB",
+    "code": "1STPRIMFMF",
     "rank": 1,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 3,
     "riskReward": {
       "ratio": 0.3
     },
-    "adx": 21.17647889062213,
-    "mfi": 70.06677206078592,
-    "obvTrend": "rising"
+    "adx": 31.21677385051276,
+    "mfi": 34.652117595463025,
+    "obvTrend": "falling"
   },
   {
-    "code": "COPPERTECH",
+    "code": "CENTRALINS",
     "rank": 2,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 2.1
+      "ratio": 0.9
     },
-    "adx": 23.23022870137237,
-    "mfi": 72.21713208802048,
-    "obvTrend": "flat"
+    "adx": 13.350557916479895,
+    "mfi": 75.16453646413011,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BSC",
+    "rank": 3,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 1.5
+    },
+    "adx": 22.42372590386432,
+    "mfi": 54.48564629368641,
+    "obvTrend": "falling"
   },
   {
     "code": "RUNNERAUTO",
-    "rank": 3,
-    "rankChange": -2,
-    "riskReward": {
-      "ratio": 0
-    },
-    "adx": 24.883505658918697,
-    "mfi": 71.36078401832154,
+    "rank": 4,
+    "rankChange": -1,
+    "riskReward": null,
+    "adx": 25.86193752902128,
+    "mfi": 74.99891452593893,
     "obvTrend": "rising"
   },
   {
-    "code": "1STPRIMFMF",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.8
-    },
-    "adx": 32.64185495419211,
-    "mfi": 48.798458484136695,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "SQUARETEXT",
+    "code": "FINEFOODS",
     "rank": 5,
     "rankChange": null,
     "status": "new",
-    "riskReward": null,
-    "adx": 36.34767628434084,
-    "mfi": 66.7685757828695,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "KARNAPHULI",
-    "rank": 6,
-    "rankChange": null,
-    "status": "new",
     "riskReward": {
-      "ratio": 0.6
+      "ratio": 0.5
     },
-    "adx": 19.198077816658884,
-    "mfi": 63.88030850819452,
+    "adx": 26.50268609201135,
+    "mfi": 44.85405566328597,
     "obvTrend": "rising"
   },
   {
     "code": "ENVOYTEX",
-    "rank": 7,
+    "rank": 6,
     "rankChange": 1,
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 29.3167381174149,
-    "mfi": 62.197366052000156,
-    "obvTrend": "falling"
+    "riskReward": null,
+    "adx": 29.544554758862194,
+    "mfi": 61.54926095988384,
+    "obvTrend": "flat"
   },
   {
     "code": "SPCERAMICS",
+    "rank": 7,
+    "rankChange": 1,
+    "riskReward": null,
+    "adx": 38.9907062939838,
+    "mfi": 64.97184531670544,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "SPCL",
     "rank": 8,
     "rankChange": null,
     "status": "new",
-    "riskReward": null,
-    "adx": 40.15701095861755,
-    "mfi": 65.30089979573586,
+    "riskReward": {
+      "ratio": 1
+    },
+    "adx": 33.378068847865144,
+    "mfi": 46.50737972830113,
     "obvTrend": "falling"
   },
   {
     "code": "SAPORTL",
     "rank": 9,
-    "rankChange": -6,
+    "rankChange": 0,
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 0.1
     },
-    "adx": 17.310799933652007,
-    "mfi": 59.78670944145818,
+    "adx": 19.052095880596312,
+    "mfi": 60.75573051719487,
     "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMCOT",
+    "code": "BPPL",
     "rank": 10,
-    "rankChange": 0,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
-      "ratio": 0
+      "ratio": 1
     },
-    "adx": 28.93595406096102,
-    "mfi": 45.7072808358906,
+    "adx": 37.229512533023644,
+    "mfi": 36.009645994533116,
     "obvTrend": "falling"
   }
 ]
