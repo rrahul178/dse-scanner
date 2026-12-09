@@ -1,117 +1,112 @@
 [
   {
-    "code": "SIPLC",
+    "code": "DELTALIFE",
     "rank": 1,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 1.2
     },
-    "adx": 19.609929791887744,
-    "mfi": 61.90172111189771,
+    "adx": 20.705056290838563,
+    "mfi": 54.53311186943743,
     "obvTrend": "rising"
   },
   {
-    "code": "SIMTEX",
+    "code": "RUNNERAUTO",
     "rank": 2,
     "rankChange": null,
     "status": "new",
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 27.017673755615245,
-    "mfi": 60.33141706501552,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BSC",
-    "rank": 3,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 22.67657212680781,
-    "mfi": 56.01314278901295,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SQUARETEXT",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
     "riskReward": null,
-    "adx": 38.2708209037883,
-    "mfi": 68.2917104409265,
+    "adx": 27.620027731976815,
+    "mfi": 68.87154497095851,
     "obvTrend": "rising"
   },
   {
-    "code": "SAPORTL",
-    "rank": 5,
+    "code": "ARGONDENIM",
+    "rank": 3,
     "rankChange": 4,
     "riskReward": {
       "ratio": 0.1
     },
-    "adx": 20.74133919197286,
-    "mfi": 60.76471872180317,
+    "adx": 22.21807505731029,
+    "mfi": 53.44750796038428,
     "obvTrend": "rising"
   },
   {
-    "code": "ACMEPL",
-    "rank": 6,
+    "code": "ASIATICLAB",
+    "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.7
+      "ratio": 1
     },
-    "adx": 26.8671893466073,
-    "mfi": 58.050495701253595,
-    "obvTrend": "falling"
+    "adx": 25.614434145383456,
+    "mfi": 58.73915968084022,
+    "obvTrend": "rising"
   },
   {
-    "code": "ARGONDENIM",
+    "code": "SQUARETEXT",
+    "rank": 5,
+    "rankChange": -1,
+    "riskReward": null,
+    "adx": 38.94628708738205,
+    "mfi": 59.90714691184515,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "SIMTEX",
+    "rank": 6,
+    "rankChange": -4,
+    "riskReward": null,
+    "adx": 28.99826087969073,
+    "mfi": 63.42828549268216,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "SPCL",
     "rank": 7,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.2
+      "ratio": 1.7
     },
-    "adx": 21.61851618126995,
-    "mfi": 43.328775951734094,
+    "adx": 29.290827213314653,
+    "mfi": 39.30847114226681,
     "obvTrend": "falling"
   },
   {
-    "code": "ITC",
+    "code": "ENVOYTEX",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.1
-    },
-    "adx": 38.343031843601075,
-    "mfi": 88.17837551714491,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SPCERAMICS",
-    "rank": 9,
-    "rankChange": -2,
-    "riskReward": {
       "ratio": 0
     },
-    "adx": 38.926931356787115,
-    "mfi": 67.18143944615416,
+    "adx": 30.56621567135493,
+    "mfi": 63.160089137012605,
     "obvTrend": "rising"
   },
   {
-    "code": "IPDC",
+    "code": "BSC",
+    "rank": 9,
+    "rankChange": -6,
+    "riskReward": {
+      "ratio": 1.5
+    },
+    "adx": 22.53004225029047,
+    "mfi": 45.5130848237063,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BPPL",
     "rank": 10,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 3.2
+      "ratio": 1.1
     },
-    "adx": 26.635262832891197,
-    "mfi": 51.736044416065084,
+    "adx": 36.5166842387401,
+    "mfi": 36.64399753666933,
     "obvTrend": "falling"
   }
 ]
