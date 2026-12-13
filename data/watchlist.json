@@ -1,111 +1,114 @@
 [
   {
-    "code": "AGNISYSL",
+    "code": "ARGONDENIM",
     "rank": 1,
+    "rankChange": 8,
+    "riskReward": {
+      "ratio": 0
+    },
+    "adx": 24.2663837526288,
+    "mfi": 67.9074205679619,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "WATACHEM",
+    "rank": 2,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 38.41928617639792,
+    "mfi": 52.595407012775674,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "SAIHAMTEX",
+    "rank": 3,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.4
     },
-    "adx": 28.234846172119127,
-    "mfi": 71.22180281016563,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "ASIATICLAB",
-    "rank": 2,
-    "rankChange": 2,
-    "riskReward": {
-      "ratio": 0.8
-    },
-    "adx": 25.949878324805304,
-    "mfi": 49.4009641297455,
-    "obvTrend": "rising"
+    "adx": 20.228785410058585,
+    "mfi": 36.39051794430828,
+    "obvTrend": "flat"
   },
   {
     "code": "SPCL",
-    "rank": 3,
-    "rankChange": 4,
+    "rank": 4,
+    "rankChange": -1,
     "riskReward": {
-      "ratio": 2
+      "ratio": 1.6
     },
-    "adx": 27.67226882072061,
-    "mfi": 31.958348675236024,
+    "adx": 26.30227329989362,
+    "mfi": 26.168423818554146,
     "obvTrend": "falling"
   },
   {
-    "code": "CONTININS",
-    "rank": 4,
+    "code": "KARNAPHULI",
+    "rank": 5,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.6
-    },
-    "adx": 26.99630432178347,
-    "mfi": 80.36275583119279,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "RUNNERAUTO",
-    "rank": 5,
-    "rankChange": -3,
-    "riskReward": null,
-    "adx": 27.652384942601007,
-    "mfi": 61.431064143799915,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "ENVOYTEX",
-    "rank": 6,
-    "rankChange": 2,
-    "riskReward": null,
-    "adx": 31.29567344159924,
-    "mfi": 61.41807769379913,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SQUARETEXT",
-    "rank": 7,
-    "rankChange": -2,
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 39.57350724181597,
-    "mfi": 54.41370173713404,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BSC",
-    "rank": 8,
-    "rankChange": 1,
-    "riskReward": {
       "ratio": 0.7
     },
-    "adx": 21.841899687927224,
-    "mfi": 35.97363170219569,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "ARGONDENIM",
-    "rank": 9,
-    "rankChange": -6,
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 22.77480749691728,
-    "mfi": 53.03804024768432,
+    "adx": 24.21593532960219,
+    "mfi": 68.52042610333038,
     "obvTrend": "rising"
   },
   {
-    "code": "1STPRIMFMF",
-    "rank": 10,
+    "code": "SIMTEX",
+    "rank": 6,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 34.497255930489935,
+    "mfi": 82.54377079487251,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BNIPLC",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0
+    },
+    "adx": 25.008266561498825,
+    "mfi": 66.05845893632976,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "SPCERAMICS",
+    "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.3
     },
-    "adx": 30.32429305579041,
-    "mfi": 29.72271516065838,
+    "adx": 39.83195656795218,
+    "mfi": 67.81762844468278,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "SICL",
+    "rank": 9,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 45.96364670571986,
+    "mfi": 81.14898101347087,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "FEKDIL",
+    "rank": 10,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 2
+    },
+    "adx": 23.29281788163604,
+    "mfi": 42.62023925296241,
     "obvTrend": "falling"
   }
 ]
