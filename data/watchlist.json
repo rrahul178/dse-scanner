@@ -1,114 +1,114 @@
 [
   {
-    "code": "ARGONDENIM",
-    "rank": 1,
-    "rankChange": 8,
-    "riskReward": {
-      "ratio": 0
-    },
-    "adx": 24.2663837526288,
-    "mfi": 67.9074205679619,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "WATACHEM",
-    "rank": 2,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 38.41928617639792,
-    "mfi": 52.595407012775674,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SAIHAMTEX",
-    "rank": 3,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 20.228785410058585,
-    "mfi": 36.39051794430828,
-    "obvTrend": "flat"
-  },
-  {
     "code": "SPCL",
-    "rank": 4,
-    "rankChange": -1,
+    "rank": 1,
+    "rankChange": 3,
     "riskReward": {
-      "ratio": 1.6
+      "ratio": 1.3
     },
-    "adx": 26.30227329989362,
-    "mfi": 26.168423818554146,
+    "adx": 24.522630716223706,
+    "mfi": 33.22627650681417,
     "obvTrend": "falling"
   },
   {
-    "code": "KARNAPHULI",
-    "rank": 5,
+    "code": "AL-HAJTEX",
+    "rank": 2,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 4.9
+    },
+    "adx": 22.79870142082161,
+    "mfi": 68.31763552703211,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "BBSCABLES",
+    "rank": 3,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.7
     },
-    "adx": 24.21593532960219,
-    "mfi": 68.52042610333038,
+    "adx": 26.967519741013298,
+    "mfi": 75.2001768552162,
     "obvTrend": "rising"
   },
   {
-    "code": "SIMTEX",
-    "rank": 6,
+    "code": "BPPL",
+    "rank": 4,
     "rankChange": null,
     "status": "new",
+    "riskReward": {
+      "ratio": 1.2
+    },
+    "adx": 37.121525262363754,
+    "mfi": 46.129957067947196,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "ARGONDENIM",
+    "rank": 5,
+    "rankChange": -4,
     "riskReward": null,
-    "adx": 34.497255930489935,
-    "mfi": 82.54377079487251,
+    "adx": 26.20817442037489,
+    "mfi": 74.15236729932471,
     "obvTrend": "rising"
   },
   {
     "code": "BNIPLC",
+    "rank": 6,
+    "rankChange": 1,
+    "riskReward": {
+      "ratio": 0.6
+    },
+    "adx": 24.40898164061582,
+    "mfi": 73.85928646206197,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "GENEXIL",
     "rank": 7,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0
+      "ratio": 0.2
     },
-    "adx": 25.008266561498825,
-    "mfi": 66.05845893632976,
-    "obvTrend": "flat"
+    "adx": 44.90536587135607,
+    "mfi": 73.64175587896052,
+    "obvTrend": "rising"
   },
   {
-    "code": "SPCERAMICS",
+    "code": "SAMORITA",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.3
+      "ratio": 0.5
     },
-    "adx": 39.83195656795218,
-    "mfi": 67.81762844468278,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "SICL",
-    "rank": 9,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 45.96364670571986,
-    "mfi": 81.14898101347087,
+    "adx": 22.820674788901506,
+    "mfi": 79.39113160880622,
     "obvTrend": "rising"
   },
   {
-    "code": "FEKDIL",
+    "code": "SPCERAMICS",
+    "rank": 9,
+    "rankChange": -1,
+    "riskReward": {
+      "ratio": 0.8
+    },
+    "adx": 39.304682314207874,
+    "mfi": 66.39440062302162,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "ENVOYTEX",
     "rank": 10,
     "rankChange": null,
     "status": "new",
-    "riskReward": {
-      "ratio": 2
-    },
-    "adx": 23.29281788163604,
-    "mfi": 42.62023925296241,
-    "obvTrend": "falling"
+    "riskReward": null,
+    "adx": 33.5358154081558,
+    "mfi": 72.5171397117256,
+    "obvTrend": "rising"
   }
 ]
