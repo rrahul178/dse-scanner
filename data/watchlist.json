@@ -1,108 +1,116 @@
 [
   {
-    "code": "DOREENPWR",
+    "code": "SONARGAON",
     "rank": 1,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 30.845182833513583,
-    "mfi": 59.80777480298274,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "SPCL",
-    "rank": 2,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.8
-    },
-    "adx": 23.81065130615129,
-    "mfi": 45.63292777576764,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BPPL",
-    "rank": 3,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.6
-    },
-    "adx": 38.21155855576614,
-    "mfi": 59.669236055335716,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "ARGONDENIM",
-    "rank": 4,
-    "rankChange": 0,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
       "ratio": 0.2
     },
-    "adx": 27.315269253551637,
-    "mfi": 65.63092866607622,
-    "obvTrend": "rising"
+    "adx": 37.37654230758454,
+    "mfi": 71.28063378368192,
+    "obvTrend": "flat"
   },
   {
-    "code": "ASIAINS",
-    "rank": 5,
-    "rankChange": 0,
-    "riskReward": null,
-    "adx": 32.9337272532057,
-    "mfi": 98.36261201238302,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "RUNNERAUTO",
-    "rank": 6,
-    "rankChange": 0,
+    "code": "GPHISPAT",
+    "rank": 2,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
       "ratio": 0.5
     },
-    "adx": 27.388141294421878,
-    "mfi": 55.09956388800565,
+    "adx": 23.783593097255658,
+    "mfi": 73.67587961088226,
     "obvTrend": "rising"
   },
   {
-    "code": "DGIC",
-    "rank": 7,
-    "rankChange": 0,
+    "code": "CRYSTALINS",
+    "rank": 3,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
-      "ratio": 0.3
+      "ratio": 0.6
     },
-    "adx": 20.551809163332344,
-    "mfi": 36.32959985609189,
-    "obvTrend": "flat"
+    "adx": 24.42684216446717,
+    "mfi": 74.73141576298104,
+    "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMCOT",
-    "rank": 8,
-    "rankChange": 0,
+    "code": "RELIANCINS",
+    "rank": 4,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 1.5
+    },
+    "adx": 19.67792615579914,
+    "mfi": 73.5624044576312,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "PROVATIINS",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
       "ratio": 0.2
     },
-    "adx": 34.525281624445434,
-    "mfi": 55.11305507756443,
-    "obvTrend": "falling"
+    "adx": 9.738300491241976,
+    "mfi": 76.2949611342968,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "DOREENPWR",
+    "rank": 6,
+    "rankChange": -5,
+    "riskReward": {
+      "ratio": 0.6
+    },
+    "adx": 31.5439451798567,
+    "mfi": 67.10227242797612,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "CENTRALINS",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 30.366129778446297,
+    "mfi": 94.12642683646786,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "PRAGATIINS",
+    "rank": 8,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.7
+    },
+    "adx": 19.90544577371566,
+    "mfi": 77.98474995759712,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ASIATICLAB",
+    "rank": 9,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 30.99198991909916,
+    "mfi": 54.26704154186959,
+    "obvTrend": "rising"
   },
   {
     "code": "SAIHAMTEX",
-    "rank": 9,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 20.078152874469886,
-    "mfi": 49.76976027616933,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "ENVOYTEX",
     "rank": 10,
-    "rankChange": 0,
+    "rankChange": -1,
     "riskReward": null,
-    "adx": 34.57813174126132,
-    "mfi": 71.80292262652057,
-    "obvTrend": "rising"
+    "adx": 21.200827256122352,
+    "mfi": 50.69412242406874,
+    "obvTrend": "flat"
   }
 ]
