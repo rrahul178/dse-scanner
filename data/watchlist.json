@@ -1,115 +1,119 @@
 [
   {
-    "code": "GQBALLPEN",
+    "code": "EXIM1STMF",
     "rank": 1,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 2.8
+      "ratio": 0.2
     },
-    "adx": 12.410187424298348,
-    "mfi": 57.06963606028923,
+    "adx": 18.99403882080282,
+    "mfi": 79.56932046072717,
     "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMTEX",
+    "code": "TECHNODRUG",
     "rank": 2,
-    "rankChange": 8,
-    "riskReward": null,
-    "adx": 22.47311403361396,
-    "mfi": 63.74605151104015,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "RELIANCINS",
-    "rank": 3,
-    "rankChange": 1,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
-      "ratio": 1.9
+      "ratio": 7.7
     },
-    "adx": 21.150230143086052,
-    "mfi": 76.07259865435832,
+    "adx": 26.386512500869053,
+    "mfi": 72.20685784657586,
     "obvTrend": "rising"
   },
   {
     "code": "BEXIMCO",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
+    "rank": 3,
+    "rankChange": 1,
     "riskReward": {
-      "ratio": 3
+      "ratio": 5
     },
     "adx": null,
-    "mfi": 45.52277903105376,
+    "mfi": 54.806864723965056,
     "obvTrend": "falling"
   },
   {
-    "code": "SPCERAMICS",
+    "code": "GQBALLPEN",
+    "rank": 4,
+    "rankChange": -3,
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 14.548914311488003,
+    "mfi": 62.5002256215978,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "FINEFOODS",
     "rank": 5,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 1.5
+      "ratio": 1.1
     },
-    "adx": 33.7067247574056,
-    "mfi": 62.662516876811644,
-    "obvTrend": "falling"
+    "adx": 26.611690875844,
+    "mfi": 68.44080297843297,
+    "obvTrend": "flat"
   },
   {
-    "code": "SPCL",
+    "code": "IPDC",
     "rank": 6,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 2
+      "ratio": 5.4
     },
-    "adx": 21.501169590582258,
-    "mfi": 40.16884186195998,
+    "adx": 17.939834087486524,
+    "mfi": 33.06855425413721,
     "obvTrend": "falling"
   },
   {
-    "code": "ENVOYTEX",
+    "code": "DUTCHBANGL",
     "rank": 7,
     "rankChange": null,
     "status": "new",
-    "riskReward": null,
-    "adx": 35.030962882562434,
-    "mfi": 67.8740663689946,
-    "obvTrend": "rising"
+    "riskReward": {
+      "ratio": 0.6
+    },
+    "adx": 42.15893698406581,
+    "mfi": 35.631875425192675,
+    "obvTrend": "falling"
   },
   {
-    "code": "BPPL",
+    "code": "UTTARABANK",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 2.8
-    },
-    "adx": 38.47739256812912,
-    "mfi": 52.02636735795858,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "DOREENPWR",
-    "rank": 9,
-    "rankChange": -3,
-    "riskReward": {
       "ratio": 1.4
     },
-    "adx": 31.310232806760688,
-    "mfi": 62.380201206880024,
-    "obvTrend": "rising"
+    "adx": 38.21572120002334,
+    "mfi": 41.84470560632115,
+    "obvTrend": "falling"
   },
   {
-    "code": "1STPRIMFMF",
-    "rank": 10,
+    "code": "JAMUNABANK",
+    "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.4
+      "ratio": 1
     },
-    "adx": 31.746222622821353,
-    "mfi": 33.29563952587857,
+    "adx": 21.821113243804803,
+    "mfi": 40.19863625373409,
     "obvTrend": "falling"
+  },
+  {
+    "code": "SPCERAMICS",
+    "rank": 10,
+    "rankChange": -5,
+    "riskReward": {
+      "ratio": 1.2
+    },
+    "adx": 32.19614052953744,
+    "mfi": 63.35662237601584,
+    "obvTrend": "rising"
   }
 ]
