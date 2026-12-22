@@ -1,119 +1,116 @@
 [
   {
-    "code": "EXIM1STMF",
+    "code": "RUNNERAUTO",
     "rank": 1,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.2
-    },
-    "adx": 18.99403882080282,
-    "mfi": 79.56932046072717,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "TECHNODRUG",
-    "rank": 2,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 7.7
-    },
-    "adx": 26.386512500869053,
-    "mfi": 72.20685784657586,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "BEXIMCO",
-    "rank": 3,
-    "rankChange": 1,
-    "riskReward": {
-      "ratio": 5
-    },
-    "adx": null,
-    "mfi": 54.806864723965056,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "GQBALLPEN",
-    "rank": 4,
-    "rankChange": -3,
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 14.548914311488003,
-    "mfi": 62.5002256215978,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "FINEFOODS",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 1.1
-    },
-    "adx": 26.611690875844,
-    "mfi": 68.44080297843297,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "IPDC",
-    "rank": 6,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 5.4
-    },
-    "adx": 17.939834087486524,
-    "mfi": 33.06855425413721,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "DUTCHBANGL",
-    "rank": 7,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.6
     },
-    "adx": 42.15893698406581,
-    "mfi": 35.631875425192675,
+    "adx": 26.712087157332043,
+    "mfi": 62.15195542176566,
     "obvTrend": "falling"
   },
   {
-    "code": "UTTARABANK",
-    "rank": 8,
+    "code": "TECHNODRUG",
+    "rank": 2,
+    "rankChange": 0,
+    "riskReward": {
+      "ratio": 0.3
+    },
+    "adx": 26.682763014284088,
+    "mfi": 72.87361423488016,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "JANATAINS",
+    "rank": 3,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 1.4
+      "ratio": 0.4
     },
-    "adx": 38.21572120002334,
-    "mfi": 41.84470560632115,
+    "adx": 35.398899128273705,
+    "mfi": 69.00523979918654,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "CONTININS",
+    "rank": 4,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 39.222947135053836,
+    "mfi": 76.70601215014078,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "PRIMEBANK",
+    "rank": 5,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 33.3664909605387,
+    "mfi": 28.89694592107216,
     "obvTrend": "falling"
   },
   {
-    "code": "JAMUNABANK",
+    "code": "ARGONDENIM",
+    "rank": 6,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.3
+    },
+    "adx": 25.529726623881153,
+    "mfi": 61.47885646676871,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "DOREENPWR",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 1.9
+    },
+    "adx": 29.773032750111152,
+    "mfi": 63.70422264074328,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "GQBALLPEN",
+    "rank": 8,
+    "rankChange": -4,
+    "riskReward": null,
+    "adx": 17.596753438266457,
+    "mfi": 72.5777472410093,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "CRYSTALINS",
     "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 1
+      "ratio": 0.4
     },
-    "adx": 21.821113243804803,
-    "mfi": 40.19863625373409,
-    "obvTrend": "falling"
+    "adx": 31.115092341262493,
+    "mfi": 64.98348071730237,
+    "obvTrend": "rising"
   },
   {
-    "code": "SPCERAMICS",
+    "code": "SAIHAMCOT",
     "rank": 10,
-    "rankChange": -5,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
-      "ratio": 1.2
+      "ratio": 0.6
     },
-    "adx": 32.19614052953744,
-    "mfi": 63.35662237601584,
+    "adx": 34.059031255501345,
+    "mfi": 35.44774642960341,
     "obvTrend": "rising"
   }
 ]
