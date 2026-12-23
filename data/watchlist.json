@@ -1,116 +1,116 @@
 [
   {
-    "code": "RUNNERAUTO",
+    "code": "NAVANACNG",
     "rank": 1,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.6
+      "ratio": 0.4
     },
-    "adx": 26.712087157332043,
-    "mfi": 62.15195542176566,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "TECHNODRUG",
-    "rank": 2,
-    "rankChange": 0,
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 26.682763014284088,
-    "mfi": 72.87361423488016,
+    "adx": 37.6560124019799,
+    "mfi": 74.72094383710626,
     "obvTrend": "rising"
   },
   {
-    "code": "JANATAINS",
+    "code": "ORIONINFU",
+    "rank": 2,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.1
+    },
+    "adx": 25.949663304050425,
+    "mfi": 59.375773105478366,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "SICL",
     "rank": 3,
     "rankChange": null,
     "status": "new",
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 35.398899128273705,
-    "mfi": 69.00523979918654,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "CONTININS",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
     "riskReward": null,
-    "adx": 39.222947135053836,
-    "mfi": 76.70601215014078,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "PRIMEBANK",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": 33.3664909605387,
-    "mfi": 28.89694592107216,
+    "adx": 50.93473599300318,
+    "mfi": 75.97264466285027,
     "obvTrend": "falling"
   },
   {
-    "code": "ARGONDENIM",
-    "rank": 6,
+    "code": "FEDERALINS",
+    "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.3
     },
-    "adx": 25.529726623881153,
-    "mfi": 61.47885646676871,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "DOREENPWR",
-    "rank": 7,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 1.9
-    },
-    "adx": 29.773032750111152,
-    "mfi": 63.70422264074328,
+    "adx": 28.84815683302539,
+    "mfi": 82.97759674478937,
     "obvTrend": "rising"
   },
   {
     "code": "GQBALLPEN",
-    "rank": 8,
-    "rankChange": -4,
+    "rank": 5,
+    "rankChange": 3,
     "riskReward": null,
-    "adx": 17.596753438266457,
-    "mfi": 72.5777472410093,
+    "adx": 21.12511933111471,
+    "mfi": 79.43958164462244,
     "obvTrend": "rising"
   },
   {
-    "code": "CRYSTALINS",
+    "code": "DUTCHBANGL",
+    "rank": 6,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.1
+    },
+    "adx": 40.2444296003256,
+    "mfi": 35.76140293681526,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "EIL",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 43.528008731640874,
+    "mfi": 75.19829628630593,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ARGONDENIM",
+    "rank": 8,
+    "rankChange": -2,
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 24.364443828848355,
+    "mfi": 62.40203285441162,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "PURABIGEN",
     "rank": 9,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.4
+      "ratio": 0.2
     },
-    "adx": 31.115092341262493,
-    "mfi": 64.98348071730237,
+    "adx": 31.2179019582691,
+    "mfi": 71.34257366734668,
     "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMCOT",
+    "code": "KARNAPHULI",
     "rank": 10,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.6
+      "ratio": 0
     },
-    "adx": 34.059031255501345,
-    "mfi": 35.44774642960341,
+    "adx": 35.85635798813253,
+    "mfi": 71.41545630562541,
     "obvTrend": "rising"
   }
 ]
