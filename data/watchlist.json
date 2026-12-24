@@ -1,116 +1,116 @@
 [
   {
-    "code": "NAVANACNG",
+    "code": "SUMITPOWER",
     "rank": 1,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.4
+      "ratio": 0.5
     },
-    "adx": 37.6560124019799,
-    "mfi": 74.72094383710626,
+    "adx": 36.46233477856417,
+    "mfi": 71.95917981041053,
     "obvTrend": "rising"
-  },
-  {
-    "code": "ORIONINFU",
-    "rank": 2,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.1
-    },
-    "adx": 25.949663304050425,
-    "mfi": 59.375773105478366,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "SICL",
-    "rank": 3,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": null,
-    "adx": 50.93473599300318,
-    "mfi": 75.97264466285027,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "FEDERALINS",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.3
-    },
-    "adx": 28.84815683302539,
-    "mfi": 82.97759674478937,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "GQBALLPEN",
-    "rank": 5,
-    "rankChange": 3,
-    "riskReward": null,
-    "adx": 21.12511933111471,
-    "mfi": 79.43958164462244,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "DUTCHBANGL",
-    "rank": 6,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.1
-    },
-    "adx": 40.2444296003256,
-    "mfi": 35.76140293681526,
-    "obvTrend": "falling"
   },
   {
     "code": "EIL",
-    "rank": 7,
+    "rank": 2,
+    "rankChange": 5,
+    "riskReward": {
+      "ratio": 1.5
+    },
+    "adx": 41.646897450189904,
+    "mfi": 68.63104604292948,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "GPHISPAT",
+    "rank": 3,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.5
+      "ratio": 1.5
     },
-    "adx": 43.528008731640874,
-    "mfi": 75.19829628630593,
+    "adx": 29.871594074779804,
+    "mfi": 67.19541843057266,
     "obvTrend": "rising"
   },
   {
-    "code": "ARGONDENIM",
-    "rank": 8,
-    "rankChange": -2,
-    "riskReward": {
-      "ratio": 0.5
-    },
-    "adx": 24.364443828848355,
-    "mfi": 62.40203285441162,
+    "code": "AIBL1STIMF",
+    "rank": 4,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": null,
+    "adx": 40.770925818820224,
+    "mfi": 73.6773315334189,
     "obvTrend": "rising"
   },
   {
-    "code": "PURABIGEN",
-    "rank": 9,
+    "code": "KAY&QUE",
+    "rank": 5,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.2
     },
-    "adx": 31.2179019582691,
-    "mfi": 71.34257366734668,
+    "adx": 18.007630367051952,
+    "mfi": 62.48471384852826,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "ARGONDENIM",
+    "rank": 6,
+    "rankChange": 2,
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 22.776889008279273,
+    "mfi": 62.976988017912,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "SICL",
+    "rank": 7,
+    "rankChange": -4,
+    "riskReward": {
+      "ratio": 2.2
+    },
+    "adx": 47.768819331608555,
+    "mfi": 69.9357106407008,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "UTTARABANK",
+    "rank": 8,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.5
+    },
+    "adx": 37.73400282086571,
+    "mfi": 49.20791462708027,
     "obvTrend": "rising"
   },
   {
     "code": "KARNAPHULI",
+    "rank": 9,
+    "rankChange": 1,
+    "riskReward": {
+      "ratio": 0.2
+    },
+    "adx": 35.58587567741761,
+    "mfi": 68.0484716980325,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "PRIMEBANK",
     "rank": 10,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0
+      "ratio": 0.9
     },
-    "adx": 35.85635798813253,
-    "mfi": 71.41545630562541,
+    "adx": 31.96781987620714,
+    "mfi": 50.2799052112596,
     "obvTrend": "rising"
   }
 ]
