@@ -1,120 +1,118 @@
 [
   {
-    "code": "SQUARETEXT",
+    "code": "ASIATICLAB",
     "rank": 1,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 1,
     "riskReward": {
-      "ratio": 0.4
+      "ratio": 0.7
     },
-    "adx": 31.74966840691737,
-    "mfi": 34.972291703052036,
+    "adx": 24.759029952731265,
+    "mfi": 43.05784090067493,
     "obvTrend": "falling"
   },
   {
-    "code": "ASIATICLAB",
+    "code": "SQUARETEXT",
     "rank": 2,
+    "rankChange": -1,
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 31.774835938480486,
+    "mfi": 42.12285955545332,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "APEXSPINN",
+    "rank": 3,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.9
+    },
+    "adx": 22.20548674148153,
+    "mfi": 52.02409904342731,
+    "obvTrend": "rising"
+  },
+  {
+    "code": "SAIHAMCOT",
+    "rank": 4,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.8
+    },
+    "adx": 27.01448889838624,
+    "mfi": 43.15986190952143,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "FINEFOODS",
+    "rank": 5,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0
     },
-    "adx": 25.298525344929406,
-    "mfi": 37.95199433949142,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "SONARGAON",
-    "rank": 3,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.5
-    },
-    "adx": 30.6330122184039,
-    "mfi": 62.28146501300313,
-    "obvTrend": "flat"
-  },
-  {
-    "code": "ITC",
-    "rank": 4,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.6
-    },
-    "adx": 44.26548551060942,
-    "mfi": 78.07900151429645,
+    "adx": 34.15962471357611,
+    "mfi": 55.69054715191553,
     "obvTrend": "rising"
   },
   {
-    "code": "BEXIMCO",
-    "rank": 5,
-    "rankChange": 2,
-    "riskReward": {
-      "ratio": 0.4
-    },
-    "adx": null,
-    "mfi": 43.30380113383604,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "ARGONDENIM",
+    "code": "ROBI",
     "rank": 6,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.5
-    },
-    "adx": 20.695342914346405,
-    "mfi": 64.99749428761828,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "EIL",
-    "rank": 7,
-    "rankChange": -1,
-    "riskReward": {
       "ratio": 0.8
     },
-    "adx": 38.32211521168981,
-    "mfi": 70.16194364070404,
+    "adx": 33.83964266097477,
+    "mfi": 57.28188937649464,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "DUTCHBANGL",
+    "rank": 7,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.3
+    },
+    "adx": 36.52382517979816,
+    "mfi": 51.98440972760135,
     "obvTrend": "rising"
   },
   {
-    "code": "SAMORITA",
+    "code": "KARNAPHULI",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
       "ratio": 0.1
     },
-    "adx": 39.90674385769777,
-    "mfi": 68.12024275658334,
+    "adx": 35.270006192802775,
+    "mfi": 70.70190566691532,
     "obvTrend": "rising"
   },
   {
-    "code": "SUMITPOWER",
+    "code": "BEXIMCO",
     "rank": 9,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": -4,
     "riskReward": {
-      "ratio": 0.9
+      "ratio": 0.7
     },
-    "adx": 35.58855649498427,
-    "mfi": 73.13740295889468,
-    "obvTrend": "rising"
+    "adx": null,
+    "mfi": 34.245793277062376,
+    "obvTrend": "falling"
   },
   {
-    "code": "FEKDIL",
+    "code": "EIL",
     "rank": 10,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": -3,
     "riskReward": {
-      "ratio": 0.1
+      "ratio": 1.1
     },
-    "adx": 20.327985801647067,
-    "mfi": 42.956649020051714,
+    "adx": 37.038858073866905,
+    "mfi": 65.97045898093103,
     "obvTrend": "falling"
   }
 ]
