@@ -1,118 +1,119 @@
 [
   {
-    "code": "ASIATICLAB",
+    "code": "SIMTEX",
     "rank": 1,
-    "rankChange": 1,
-    "riskReward": {
-      "ratio": 0.7
-    },
-    "adx": 24.759029952731265,
-    "mfi": 43.05784090067493,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "SQUARETEXT",
-    "rank": 2,
-    "rankChange": -1,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
       "ratio": 0.4
     },
-    "adx": 31.774835938480486,
-    "mfi": 42.12285955545332,
+    "adx": 38.27498729821747,
+    "mfi": 75.20813544784603,
     "obvTrend": "falling"
   },
   {
-    "code": "APEXSPINN",
+    "code": "DOREENPWR",
+    "rank": 2,
+    "rankChange": null,
+    "status": "new",
+    "riskReward": {
+      "ratio": 0.4
+    },
+    "adx": 23.147875163983763,
+    "mfi": 68.97850716628797,
+    "obvTrend": "flat"
+  },
+  {
+    "code": "COPPERTECH",
     "rank": 3,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.9
+      "ratio": 0.2
     },
-    "adx": 22.20548674148153,
-    "mfi": 52.02409904342731,
+    "adx": 23.497887595218206,
+    "mfi": 72.63678804805237,
     "obvTrend": "rising"
   },
   {
-    "code": "SAIHAMCOT",
+    "code": "BSC",
     "rank": 4,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.8
+      "ratio": 2.6
     },
-    "adx": 27.01448889838624,
-    "mfi": 43.15986190952143,
-    "obvTrend": "falling"
-  },
-  {
-    "code": "FINEFOODS",
-    "rank": 5,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0
-    },
-    "adx": 34.15962471357611,
-    "mfi": 55.69054715191553,
-    "obvTrend": "rising"
-  },
-  {
-    "code": "ROBI",
-    "rank": 6,
-    "rankChange": null,
-    "status": "new",
-    "riskReward": {
-      "ratio": 0.8
-    },
-    "adx": 33.83964266097477,
-    "mfi": 57.28188937649464,
+    "adx": 18.905753178589745,
+    "mfi": 42.02358121021069,
     "obvTrend": "flat"
   },
   {
-    "code": "DUTCHBANGL",
+    "code": "SQUARETEXT",
+    "rank": 5,
+    "rankChange": -3,
+    "riskReward": {
+      "ratio": 0.3
+    },
+    "adx": 31.79820464231756,
+    "mfi": 51.35304973052734,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "BEXIMCO",
+    "rank": 6,
+    "rankChange": 3,
+    "riskReward": {
+      "ratio": 1.7
+    },
+    "adx": null,
+    "mfi": 23.335220440226635,
+    "obvTrend": "falling"
+  },
+  {
+    "code": "BRACBANK",
     "rank": 7,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.3
+      "ratio": 0.7
     },
-    "adx": 36.52382517979816,
-    "mfi": 51.98440972760135,
+    "adx": 11.819631406729396,
+    "mfi": 59.40054330443533,
     "obvTrend": "rising"
   },
   {
-    "code": "KARNAPHULI",
+    "code": "CITYBANK",
     "rank": 8,
     "rankChange": null,
     "status": "new",
     "riskReward": {
-      "ratio": 0.1
+      "ratio": 1.2
     },
-    "adx": 35.270006192802775,
-    "mfi": 70.70190566691532,
+    "adx": 24.700524011449748,
+    "mfi": 55.14576885048642,
     "obvTrend": "rising"
   },
   {
-    "code": "BEXIMCO",
+    "code": "APEXSPINN",
     "rank": 9,
-    "rankChange": -4,
+    "rankChange": -6,
     "riskReward": {
-      "ratio": 0.7
+      "ratio": 1
     },
-    "adx": null,
-    "mfi": 34.245793277062376,
-    "obvTrend": "falling"
+    "adx": 22.589560992657585,
+    "mfi": 62.82659068163058,
+    "obvTrend": "rising"
   },
   {
-    "code": "EIL",
+    "code": "INTRACO",
     "rank": 10,
-    "rankChange": -3,
+    "rankChange": null,
+    "status": "new",
     "riskReward": {
-      "ratio": 1.1
+      "ratio": 7
     },
-    "adx": 37.038858073866905,
-    "mfi": 65.97045898093103,
-    "obvTrend": "falling"
+    "adx": 23.44788898691035,
+    "mfi": 30.888059452175654,
+    "obvTrend": "rising"
   }
 ]
