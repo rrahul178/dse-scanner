@@ -1,19 +1,5 @@
 [
   {
-    "#": "250",
-    "DATE": "2025-12-15",
-    "TRADING CODE": "ACMEPL",
-    "LTP*": "16",
-    "HIGH": "17.3",
-    "LOW": "15.7",
-    "OPENP*": "16.9",
-    "CLOSEP*": "16",
-    "YCP": "16.9",
-    "TRADE": "2221",
-    "VALUE (mn)": "79.389",
-    "VOLUME": "4848088"
-  },
-  {
     "#": "249",
     "DATE": "2025-12-17",
     "TRADING CODE": "ACMEPL",

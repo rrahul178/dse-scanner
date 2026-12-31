@@ -2,66 +2,62 @@
   {
     "code": "SIMTEX",
     "rank": 1,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 0.4
     },
-    "adx": 38.27498729821747,
+    "adx": 38.274994066303066,
     "mfi": 75.20813544784603,
-    "obvTrend": "falling"
+    "obvTrend": "flat"
   },
   {
     "code": "DOREENPWR",
     "rank": 2,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 0.4
     },
-    "adx": 23.147875163983763,
+    "adx": 23.147883781411398,
     "mfi": 68.97850716628797,
     "obvTrend": "flat"
   },
   {
     "code": "COPPERTECH",
     "rank": 3,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 0.2
     },
-    "adx": 23.497887595218206,
+    "adx": 23.497889876292597,
     "mfi": 72.63678804805237,
     "obvTrend": "rising"
   },
   {
     "code": "BSC",
     "rank": 4,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 2.6
     },
-    "adx": 18.905753178589745,
+    "adx": 18.905751803731402,
     "mfi": 42.02358121021069,
     "obvTrend": "flat"
   },
   {
     "code": "SQUARETEXT",
     "rank": 5,
-    "rankChange": -3,
+    "rankChange": 0,
     "riskReward": {
       "ratio": 0.3
     },
-    "adx": 31.79820464231756,
+    "adx": 31.798204719031244,
     "mfi": 51.35304973052734,
     "obvTrend": "falling"
   },
   {
     "code": "BEXIMCO",
     "rank": 6,
-    "rankChange": 3,
+    "rankChange": 0,
     "riskReward": {
       "ratio": 1.7
     },
@@ -72,47 +68,44 @@
   {
     "code": "BRACBANK",
     "rank": 7,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 0.7
     },
-    "adx": 11.819631406729396,
+    "adx": 11.819631503382334,
     "mfi": 59.40054330443533,
     "obvTrend": "rising"
   },
   {
     "code": "CITYBANK",
     "rank": 8,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 1.2
     },
-    "adx": 24.700524011449748,
+    "adx": 24.700524303382878,
     "mfi": 55.14576885048642,
     "obvTrend": "rising"
   },
   {
     "code": "APEXSPINN",
     "rank": 9,
-    "rankChange": -6,
+    "rankChange": 0,
     "riskReward": {
       "ratio": 1
     },
-    "adx": 22.589560992657585,
+    "adx": 22.58956165613964,
     "mfi": 62.82659068163058,
     "obvTrend": "rising"
   },
   {
     "code": "INTRACO",
     "rank": 10,
-    "rankChange": null,
-    "status": "new",
+    "rankChange": 0,
     "riskReward": {
       "ratio": 7
     },
-    "adx": 23.44788898691035,
+    "adx": 23.447889193547333,
     "mfi": 30.888059452175654,
     "obvTrend": "rising"
   }
